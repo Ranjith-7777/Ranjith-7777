@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-labelledby="title desc">
+  <title id="title">Ranjith Raja B — Applied AI and Backend Engineering</title>
+  <desc id="desc">A navy portfolio banner with an animated diagram showing data flowing through a model to software. Ranjith studies computer science and AI at Amrita Vishwa Vidyapeetham.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B1A2D"/><stop offset="1" stop-color="#10223B"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#349AC0" stop-opacity=".22"/><stop offset="1" stop-color="#349AC0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#80A5D8" stroke-opacity=".11"/>
+    </pattern>
+    <linearGradient id="signal" x1="604" y1="0" x2="866" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75F2CA"/><stop offset=".52" stop-color="#76CAFF"/><stop offset="1" stop-color="#BD9CFF"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="294" rx="26"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+    .mono{font-family:ui-monospace,'SFMono-Regular',Consolas,monospace}
+    .flow{opacity:.88}
+    @media (prefers-reduced-motion:no-preference){
+      .flow{animation:send 2.25s linear 2}
+      .echo{animation:pulse 2.25s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+    }
+    @keyframes send{to{stroke-dashoffset:-76}}
+    @keyframes pulse{0%,100%{opacity:.24;transform:scale(.96)}50%{opacity:.63;transform:scale(1.13)}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="296" fill="url(#bg)"/>
+    <ellipse cx="744" cy="135" rx="276" ry="213" fill="url(#halo)"/>
+    <rect x="517" width="443" height="296" fill="url(#grid)"/>
+    <path d="M0 248H960" stroke="#314867" stroke-opacity=".75"/>
+    <rect x="44" y="37" width="242" height="31" rx="15.5" fill="#152D41" stroke="#34546A"/>
+    <circle cx="60" cy="52.5" r="3.7" fill="#75F2CA"/>
+    <text x="73" y="57.5" fill="#A9F9E0" class="mono" font-size="13" letter-spacing="1.7">ENGINEERING PORTFOLIO</text>
+    <g class="sans">
+      <text x="42" y="133" fill="#F6F9FF" font-size="58" font-weight="760" letter-spacing="-2.5">Ranjith Raja B</text>
+      <text x="45" y="174" fill="#8FE8F9" font-size="22" font-weight="620">Applied AI · Backend Engineering</text>
+      <text x="45" y="207" fill="#B5C7DE" font-size="16">B.Tech CSE (AI) · Amrita Vishwa Vidyapeetham</text>
+    </g>
+    <g class="mono" font-size="13" letter-spacing="1.1">
+      <text x="45" y="276" fill="#AFC5E4">COMPUTER VISION / LLM EVALUATION / API DESIGN</text>
+    </g>
+    <rect x="555" y="37" width="360" height="184" rx="17" fill="#0A182B" fill-opacity=".84" stroke="#3A5578"/>
+    <text x="579" y="66" fill="#B5C7DE" class="mono" font-size="12" letter-spacing="1.6">FROM DATA TO SOFTWARE</text>
+    <path d="M578 78H892" stroke="#2C4260"/>
+    <g fill="none" stroke-width="2.2" stroke-linecap="round">
+      <path d="M618 129H844M738 129Q772 129 788 109Q802 92 822 92H844M738 129Q772 129 788 150Q802 167 822 167H844" stroke="#354D71"/>
+      <path class="flow" d="M618 129H844M738 129Q772 129 788 109Q802 92 822 92H844M738 129Q772 129 788 150Q802 167 822 167H844" stroke="url(#signal)" stroke-dasharray="19 57"/>
+    </g>
+    <g stroke-width="1.5">
+      <rect x="598" y="110" width="38" height="38" rx="9" fill="#163E41" stroke="#75F2CA"/>
+      <path d="M608 122h18m-18 7h18m-18 7h18" stroke="#A0FFE2" stroke-linecap="round"/>
+      <circle class="echo" cx="735" cy="129" r="25" fill="none" stroke="#76CAFF" opacity=".35"/>
+      <circle cx="735" cy="129" r="15" fill="#183753" stroke="#76CAFF"/>
+      <path d="M730 129h10m-5-5v10" stroke="#B8E9FF" stroke-linecap="round"/>
+      <circle cx="850" cy="92" r="5" fill="#BD9CFF"/>
+      <circle cx="850" cy="129" r="6" fill="#BD9CFF"/>
+      <circle cx="850" cy="167" r="5" fill="#BD9CFF"/>
+    </g>
+    <g class="mono" font-size="11" letter-spacing="1.1" text-anchor="middle">
+      <text x="617" y="200" fill="#9CF2D7">DATA</text>
+      <text x="735" y="200" fill="#9CD9FF">MODEL</text>
+      <text x="850" y="200" fill="#D2BCFF">SYSTEM</text>
+    </g>
+    <text x="914" y="276" text-anchor="end" fill="#AFC5E4" class="mono" font-size="12" letter-spacing="1.3">DATA → MODEL → SYSTEM</text>
+  </g>
+  <rect x="1" y="1" width="958" height="294" rx="26" fill="none" stroke="#416589" stroke-width="2"/>
+</svg>
