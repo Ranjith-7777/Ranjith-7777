@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="199" viewBox="0 0 466 199" role="img" aria-labelledby="title description"><title id="title">TinyTripleNet</title><desc id="description">TinyTripleNet, published research. Co-authored a lightweight CNN for thermal solar-panel fault detection. 93.07% accuracy on 12 classes and 4.8 ms per image on Coral Edge TPU. Open the paper.</desc>
+<rect x="1" y="1" width="464" height="197" rx="13" fill="#FFFFFF" stroke="#D7E4F7"/>
+<rect x="10" y="10" width="446" height="65" rx="8" fill="#EDF4FE" stroke="none"/>
+<path d="M153 54l66-24 103 8-66 25z" stroke="#81A6E2" stroke-width="1.5" fill="#B4CCF3" stroke-linecap="round" stroke-linejoin="round" /><path d="M213 32l104 8m-129 3 103 8m-129 3 101 8m-82-12 62-23m-26 26 60-23m-24 27 62-24" stroke="#EAF2FE" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M215 45l18-7 29 2-18 7z" stroke="#83A8E9" stroke-width="1.1" fill="#4B7CBD" stroke-linecap="round" stroke-linejoin="round" />
+<text x="20" y="99" fill="#1B539F" font-family="Segoe UI, Inter, DejaVu Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">PUBLISHED RESEARCH</text>
+<text x="20" y="133" fill="#142C4B" font-family="Segoe UI, Inter, DejaVu Sans, sans-serif" font-size="28" font-weight="700" letter-spacing="-.4">TinyTripleNet</text>
+<path d="M429 126l11-11m-8 0h8v8" stroke="#1B539F" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="20" y="159" fill="#475E7D" font-family="Segoe UI, Inter, DejaVu Sans, sans-serif" font-size="14" >Thermal image models for solar-panel fault detection.</text>
+<text x="20" y="181" fill="#1B539F" font-family="Segoe UI, Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="650">93.07% on 12 classes · 4.8 ms/image on Edge TPU</text></svg>
