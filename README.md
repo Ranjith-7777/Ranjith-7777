@@ -2,33 +2,38 @@
   <img src="./assets/linkedin-style/cover.svg" width="1200" alt="Ranjith Raja B. Building intelligent AI systems. Machine learning, deep learning, and full-stack development.">
 </p>
 
+<div align="center">
+  <img src="./assets/profile-body/about.svg" width="1200" alt="About Ranjith Raja B. B.Tech in Computer Science and Engineering (AI), Amrita Vishwa Vidyapeetham. I work on computer vision, AI that cites its evidence, and backend APIs."><br>
+  <img src="./assets/profile-body/selected.svg" width="1200" alt="Selected work"><br>
+  <a href="https://doi.org/10.1016/j.epsr.2025.112451"><img src="./assets/profile-body/tiny.svg" width="1200" alt="TinyTripleNet. Co-authored a solar panel fault detection CNN. 93.07% accuracy on the 12-class dataset and 4.8 ms per image on Coral Edge TPU. Read the paper."></a><br>
+  <a href="https://github.com/trivora26/sns214"><img src="./assets/profile-body/echo.svg" width="1200" alt="Project Echo. Team Neural Nexus won at TRIVORA 2026. The project flags affected records for review; I coordinated prototype roles and presented to the jury. Open the repository."></a><br>
+  <a href="https://github.com/Ranjith-7777/AquaFleet"><img src="./assets/profile-body/aqua.svg" width="1200" alt="AquaFleet. Flask and MySQL application for marine operations, with role-based access. Open the repository."></a><br>
+  <a href="https://github.com/Ranjith-7777/Opportunity-Radar"><img src="./assets/profile-body/radar.svg" width="1200" alt="Opportunity Radar, in development. Helps students check eligibility and track application deadlines for internships, scholarships and hackathons. Open the repository."></a><br>
+  <img src="./assets/profile-body/toolkit.svg" width="1200" alt="Toolkit. Python, Java, SQL. TensorFlow/Keras, scikit-learn, OpenCV and RAG. FastAPI, Flask, PostgreSQL, MySQL, Docker and Git.">
+</div>
+
 <p align="center">
-  <strong>B.Tech in Computer Science and Engineering (AI) · Amrita Vishwa Vidyapeetham</strong><br>
-  <a href="https://www.linkedin.com/in/ranjith-raja-b-2405a7343/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0001-8279-5577">ORCID</a>
+<a href="https://www.linkedin.com/in/ranjith-raja-b-2405a7343/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0001-8279-5577">ORCID</a> &nbsp;·&nbsp; <a href="https://github.com/Ranjith-7777/ECHO-Adaptive-Organizational-Intelligence/blob/main/docs/ECHO_1K.md">ECHO evaluation notes</a>
 </p>
+
+<details>
+<summary>Read the text version</summary>
 
 ## About
 
-I’m an AI student interested in what it takes to make a model useful outside a notebook. I work on computer vision, evidence-grounded AI, and the backend systems that support them. My projects range from running a fault-detection CNN on an edge device to helping teams see which records need review when their source changes.
+I study Computer Science and Engineering (AI) at Amrita Vishwa Vidyapeetham. I work on computer vision, evidence-grounded AI, and backend APIs.
 
-## Featured work
+## Selected work
 
-<p align="center">
-  <a href="https://doi.org/10.1016/j.epsr.2025.112451"><img src="./assets/linkedin-style/tinytriplenet.svg" width="390" alt="TinyTripleNet, published research. Co-authored a lightweight CNN for thermal solar-panel fault detection. 93.07% accuracy on 12 classes and 4.8 ms per image on Coral Edge TPU. Open the paper."></a>
-  <a href="https://github.com/trivora26/sns214"><img src="./assets/linkedin-style/project-echo.svg" width="390" alt="Project Echo, Team Neural Nexus, TRIVORA 2026 win. Traces downstream impact when records change. I coordinated prototype roles and presented the final build to the jury. Open the repository."></a>
-</p>
+- [TinyTripleNet](https://doi.org/10.1016/j.epsr.2025.112451) · Co-authored a compact CNN for solar-panel fault detection. 93.07% accuracy across 12 classes · 4.8 ms/image on Coral Edge TPU.
+- [Project Echo](https://github.com/trivora26/sns214) · Flags records that need human review after a source changes. Team Neural Nexus · Coordinated prototype roles and presented to the jury.
+- [AquaFleet](https://github.com/Ranjith-7777/AquaFleet) · Marine operations database and API for vessels, samples, and inspections. Flask · MySQL · Role-based access.
+- [Opportunity Radar](https://github.com/Ranjith-7777/Opportunity-Radar) · Helps students check eligibility and track application deadlines. Internships · Scholarships · Hackathons.
 
-- **[TinyTripleNet](https://doi.org/10.1016/j.epsr.2025.112451)** · I co-authored a lightweight CNN for solar-panel inspections. The published model reached **93.07% accuracy** on the 12-class dataset and ran at **4.8 ms per image** on a Coral Edge TPU.
-- **[Project Echo](https://github.com/trivora26/sns214)** · Team Neural Nexus won at TRIVORA 2026. I coordinated the prototype’s department roles and presented the final build to the jury, showing how the app flags affected records for human review.
+The separate [ECHO research prototype](https://github.com/Ranjith-7777/ECHO-Adaptive-Organizational-Intelligence/blob/main/docs/ECHO_1K.md) documents why higher evidence-selection scores didn't lead to better workflow results.
 
-## Projects and experiments
+## Toolkit
 
-- **[AquaFleet](https://github.com/Ranjith-7777/AquaFleet)** · A Flask and MySQL application for vessel coordination, research samples, and inspection records.
-- **[Opportunity Radar](https://github.com/Ranjith-7777/Opportunity-Radar)** · A work in progress that helps students check eligibility and track deadlines for internships, scholarships, and hackathons.
-- **[ECHO evaluation notes](https://github.com/Ranjith-7777/ECHO-Adaptive-Organizational-Intelligence/blob/main/docs/ECHO_1K.md)** · A separate experiment where stronger evidence scores didn’t improve workflow results. The adapted model stayed research-only.
+Python, Java, SQL, TensorFlow/Keras, scikit-learn, OpenCV, RAG, FastAPI, Flask, PostgreSQL, MySQL, Docker, Git.
 
-## Skills
-
-**Languages:** Python, Java, SQL  
-**Machine learning:** TensorFlow/Keras, scikit-learn, OpenCV, embeddings, and RAG  
-**Backend and tools:** FastAPI, Flask, PostgreSQL, MySQL, Docker, and Git
+</details>
