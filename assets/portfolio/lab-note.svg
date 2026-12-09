@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="178" viewBox="0 0 840 178" role="img" aria-labelledby="title desc">
+<title id="title">Lab note: Beyond the benchmark</title><desc id="desc">Lab note: the separate ECHO research prototype raised exact-evidence F1 from 6.45 to 96.43 percent on 60 synthetic cases, but workflow checks fell from 12 of 13 to 11 of 13. The model stayed research-only. View the evaluation.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 2.2s linear 2}
+.scan{animation:sweep 2.2s ease-in-out 2}
+.pulse{animation:pulse 2.2s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes sweep{0%,100%{transform:translateX(0)}50%{transform:translateX(64px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.09)}}
+</style>
+<rect x="1" y="1" width="838" height="176" rx="18" fill="#162028" stroke="#2B3B48"/><text x="30" y="33" font-size="13" fill="#B9F79F" class="mono" letter-spacing="1.65" font-weight="600">05 / LAB NOTE</text><text x="29" y="69" font-size="32" fill="#F4F7FC" font-weight="750" letter-spacing="-.8">Beyond the benchmark</text><text x="30" y="103" font-size="20" fill="#B3BCCB" >Better evidence scores didn’t improve</text><text x="30" y="127" font-size="20" fill="#B3BCCB" >workflow results. We kept the adapted</text><text x="30" y="151" font-size="20" fill="#B3BCCB" >model research-only.</text><rect x="465" y="29" width="327" height="53" rx="11" fill="#101B22" stroke="#345449"/><rect x="465" y="92" width="327" height="53" rx="11" fill="#101B22" stroke="#564A3D"/><text x="481" y="50" font-size="11" fill="#B3BCCB" class="mono" letter-spacing=".65">EVIDENCE F1 · 60 SYNTHETIC CASES</text><text x="481" y="73" font-size="20" fill="#B9F79F" class="mono" font-weight="650">6.45%  →  96.43%</text><text x="481" y="113" font-size="11" fill="#B3BCCB" class="mono" letter-spacing=".65">WORKFLOW CHECKS PASSED</text><text x="481" y="136" font-size="20" fill="#FFD8A0" class="mono" font-weight="650">12 of 13  →  11 of 13</text><path d="M803 23l8-8m-7 0h7v7" stroke="#B9F79F" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

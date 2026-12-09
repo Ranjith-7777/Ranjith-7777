@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-labelledby="title desc">
+<title id="title">Project Echo</title><desc id="desc">Project Echo, Team Neural Nexus, TRIVORA 2026 winner. Traces dependencies to flag records for human review after a source change. I coordinated prototype department roles and presented to the senior jury. View the team repository.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 2.2s linear 2}
+.scan{animation:sweep 2.2s ease-in-out 2}
+.pulse{animation:pulse 2.2s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes sweep{0%,100%{transform:translateX(0)}50%{transform:translateX(64px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.09)}}
+</style>
+<rect x="1" y="1" width="838" height="166" rx="18" fill="#111B24" stroke="#2B3B48"/><rect x="577" y="25" width="225" height="112" rx="12" fill="#0E1821" stroke="#2C3C4A"/><path d="M18 38V127" stroke="#9FE3F9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="36" y="35" font-size="13" fill="#9FE3F9" class="mono" letter-spacing="1.65" font-weight="600">02 / TRIVORA 2026 WIN</text><text x="35" y="75" font-size="34" fill="#F4F7FC" font-weight="750" letter-spacing="-.8">Project Echo</text><text x="36" y="104" font-size="20" fill="#B3BCCB" >Traces which records need review when</text><text x="36" y="128" font-size="20" fill="#B3BCCB" >their source changes. Team Neural Nexus.</text><text x="36" y="151" font-size="15" fill="#9FE3F9" class="mono" font-weight="650">My role: prototype coordination + jury presentation</text><path d="M615 79H653M653 79L702 51M653 79L702 106M702 51L762 79M702 106L762 79" stroke="#526E85" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M615 79H653M653 79L702 51M653 79L702 106M702 51L762 79M702 106L762 79" stroke="#9FE3F9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="trace" stroke-dasharray="14 38"/><circle cx="615" cy="79" r="5" fill="#17232D" stroke="#9FE3F9" stroke-width="1.7"/><circle cx="653" cy="79" r="8" fill="#17232D" stroke="#9FE3F9" stroke-width="1.7"/><circle cx="702" cy="51" r="7" fill="#17232D" stroke="#9FE3F9" stroke-width="1.7"/><circle cx="702" cy="106" r="7" fill="#17232D" stroke="#9FE3F9" stroke-width="1.7"/><circle cx="762" cy="79" r="10" fill="#17232D" stroke="#9FE3F9" stroke-width="1.7"/><text x="688" y="123" font-size="10" fill="#B3BCCB" text-anchor="middle" class="mono" letter-spacing="1.1">DEPENDENCY GRAPH</text><path d="M778 46l8-8m-7 0h7v7" stroke="#9FE3F9" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

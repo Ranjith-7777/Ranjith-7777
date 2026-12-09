@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="67" viewBox="0 0 840 67" role="img" aria-labelledby="title desc">
+<title id="title">Research and publications</title><desc id="desc">Research and publications. View my ORCID record.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 2.2s linear 2}
+.scan{animation:sweep 2.2s ease-in-out 2}
+.pulse{animation:pulse 2.2s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes sweep{0%,100%{transform:translateX(0)}50%{transform:translateX(64px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.09)}}
+</style>
+<rect x="1" y="1" width="838" height="65" rx="18" fill="#142720" stroke="#2B3B48"/><circle cx="28" cy="33.5" r="4.5" fill="#B9F79F"/><text x="45" y="40" font-size="21" fill="#F4F7FC" font-weight="700">Research &amp; publications</text><text x="755" y="39" font-size="13" fill="#B9F79F" class="mono" letter-spacing="1.65" font-weight="600">ORCID</text><path d="M805 37l8-8m-7 0h7v7" stroke="#B9F79F" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

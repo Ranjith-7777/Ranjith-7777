@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="201" viewBox="0 0 840 201" role="img" aria-labelledby="title desc">
+<title id="title">Engineering toolkit</title><desc id="desc">Toolkit: Python, Java, SQL. AI and data: TensorFlow, Keras, scikit-learn, OpenCV, embeddings and RAG. Backend and systems: FastAPI, Flask, PostgreSQL, MySQL, Docker, and Git.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 2.2s linear 2}
+.scan{animation:sweep 2.2s ease-in-out 2}
+.pulse{animation:pulse 2.2s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes sweep{0%,100%{transform:translateX(0)}50%{transform:translateX(64px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.09)}}
+</style>
+<rect x="1" y="1" width="838" height="199" rx="18" fill="#111B24" stroke="#2B3B48"/><text x="29" y="32" font-size="13" fill="#B9F79F" class="mono" letter-spacing="1.65" font-weight="600">06 / ENGINEERING TOOLKIT</text><rect x="29" y="54" width="248" height="122" rx="12" fill="#0E1821" stroke="#2B3B48"/><text x="46" y="79" font-size="13" fill="#B9F79F" class="mono" letter-spacing="1.65" font-weight="600">LANGUAGES</text><text x="46" y="106" font-size="17" fill="#F4F7FC" font-weight="570">Python · Java · SQL</text><rect x="291" y="54" width="248" height="122" rx="12" fill="#0E1821" stroke="#2B3B48"/><text x="308" y="79" font-size="13" fill="#9FE3F9" class="mono" letter-spacing="1.65" font-weight="600">AI &amp; DATA</text><text x="308" y="106" font-size="17" fill="#F4F7FC" font-weight="570">TensorFlow / Keras</text><text x="308" y="129" font-size="17" fill="#F4F7FC" font-weight="570">scikit-learn · OpenCV</text><text x="308" y="152" font-size="17" fill="#F4F7FC" font-weight="570">Embeddings · RAG</text><rect x="553" y="54" width="248" height="122" rx="12" fill="#0E1821" stroke="#2B3B48"/><text x="570" y="79" font-size="13" fill="#D7C5FF" class="mono" letter-spacing="1.65" font-weight="600">BACKEND &amp; SYSTEMS</text><text x="570" y="106" font-size="17" fill="#F4F7FC" font-weight="570">FastAPI · Flask</text><text x="570" y="129" font-size="17" fill="#F4F7FC" font-weight="570">PostgreSQL · MySQL</text><text x="570" y="152" font-size="17" fill="#F4F7FC" font-weight="570">Docker · Git</text>
+</svg>

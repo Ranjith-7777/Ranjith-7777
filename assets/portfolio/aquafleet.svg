@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-labelledby="title desc">
+<title id="title">AquaFleet</title><desc id="desc">AquaFleet. A marine operations database project for vessels, samples, and inspections. Flask REST API, MySQL, and role-based access. View the repository.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 2.2s linear 2}
+.scan{animation:sweep 2.2s ease-in-out 2}
+.pulse{animation:pulse 2.2s ease-in-out 2;transform-box:fill-box;transform-origin:center}
+}
+@keyframes trace{to{stroke-dashoffset:-52}}
+@keyframes sweep{0%,100%{transform:translateX(0)}50%{transform:translateX(64px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.09)}}
+</style>
+<rect x="1" y="1" width="838" height="166" rx="18" fill="#111B24" stroke="#2B3B48"/><rect x="577" y="25" width="225" height="112" rx="12" fill="#0E1821" stroke="#2C3C4A"/><path d="M18 38V127" stroke="#D7C5FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="36" y="35" font-size="13" fill="#D7C5FF" class="mono" letter-spacing="1.65" font-weight="600">03 / BACKEND ENGINEERING</text><text x="35" y="75" font-size="34" fill="#F4F7FC" font-weight="750" letter-spacing="-.8">AquaFleet</text><text x="36" y="104" font-size="20" fill="#B3BCCB" >An operations database for research vessels,</text><text x="36" y="128" font-size="20" fill="#B3BCCB" >samples, and inspection records.</text><text x="36" y="151" font-size="15" fill="#D7C5FF" class="mono" font-weight="650">Flask REST API  /  MySQL  /  role-based access</text><path d="M597 64q13-12 26 0t26 0 26 0 26 0 26 0 26 0 26 0" stroke="#9FE3F9" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".53" class="pulse"/><path d="M597 100q13-12 26 0t26 0 26 0 26 0 26 0 26 0 26 0" stroke="#D7C5FF" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".53" class="pulse"/><rect x="627" y="55" width="48" height="40" rx="9" fill="#1E293F" stroke="#D7C5FF"/><rect x="707" y="55" width="48" height="40" rx="9" fill="#1E293F" stroke="#D7C5FF"/><path d="M675 75H707" stroke="#D7C5FF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" class="trace" stroke-dasharray="9 43"/><text x="651" y="80" font-size="13" fill="#D7C5FF" class="mono" text-anchor="middle" font-weight="700">API</text><text x="731" y="80" font-size="13" fill="#D7C5FF" class="mono" text-anchor="middle" font-weight="700">DB</text><text x="688" y="122" font-size="10" fill="#B3BCCB" text-anchor="middle" class="mono" letter-spacing="1.1">SERVICE ↔ DATABASE</text><path d="M778 46l8-8m-7 0h7v7" stroke="#D7C5FF" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
